@@ -9,7 +9,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 # renovate: datasource=docker depName=docker.io/renovate/renovate
-RENOVATE_VERSION=45.18.2
+RENOVATE_VERSION=45.19.2
 
 mapfile -t configs < <(git ls-files '*.json')
 args=(--strict --no-global "${configs[@]}")
